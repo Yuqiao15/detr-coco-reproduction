@@ -1,0 +1,16 @@
+.runtime-detr/
+results/
+evidence/
+.venv/
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.zip
+*.npz
+*.jsonl*
+*.log
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
